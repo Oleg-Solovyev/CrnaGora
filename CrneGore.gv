@@ -1,0 +1,642 @@
+# cd ~/Documents/Visuals/Politics/CrneGore; dot CrneGore.gv -Tsvg -o CrneGore.svg
+
+digraph {
+  labelloc=t
+  #rankdir=LR
+  node[shape=none]
+  compound=true
+  imagepath="/home/s/Documents/Visuals/Politics/CrneGore"
+  label="GDP $8.56B Pop 633K"
+  
+  subgraph cluster_label {
+    label="label"
+    style = dashed
+    EU[fontcolor=blue]
+    
+    NATO -> Russia[label="collapse\nof the\nUSSR\n1991" fontcolor=blue color=blue style=dashed]
+    NATO -> Srbija[label="bombed\nYugoslavia\n1999" fontcolor=blue color=blue style=dashed]
+    NATO -> army[label="accession\n2017\n50/50" fontcolor=blue color=blue]
+    Russia -> Srbija[label="historically\nsupports\ncontrols NIS" fontcolor=red color=red]
+    Russia -> population[lhead=cluster_montenegro label="државни\nудар" fontcolor=red color=red style=dashed]
+    Srbija -> parlament[label="SNS\nparty" fontcolor=salmon color=salmon]
+    Srbija -> parlament[lhead=cluster_montenegro label="annexed\n1918\nindependence\n2006\nneeds\nsea access\n" fontcolor=salmon color=salmon]
+    Srbija -> church[label="архиепископ" color=salmon fontcolor=salmon]
+    Srbija -> population[label="33%\serbs" color=salmon fontcolor=salmon]
+    EU     -> president[label="pending\naccession\nbotum\nrefining\nsponsored\n76%/15%" fontcolor=blue color=blue]
+    EU     -> mafia[label="SKY" style=dashed fontcolor=blue color=blue]
+    EU     -> parlament[label="Europa\nSad" fontcolor=blue color=blue]
+    
+    subgraph cluster_montenegro {
+      label="label"
+      style = dashed
+      ANB2
+      church[fontcolor=salmon]
+      parlament
+      army[fontcolor=orange]
+      population[fontcolor=deepskyblue]
+      police2[fontcolor=orange]
+      president[fontcolor=blue]
+      court
+      mafia[fontcolor=olive]
+    }
+  }
+  
+  ANB[label="Agencija\nza nacionalnu\nbezbjednost"]
+  AmfilohijeRadović[label="AmfilohijeRadović\nRadović" labelloc=b image="AmfilohijeRadović.png"]
+  AndrijaNikolić[label="Andrija\nNikolić"]
+  BojanJovanović[label="Bojan\nJovanović\nBivši\nđakon\nSPC"] 
+  Bar[shape=box]
+  BarPort[shape=box]
+  Bemax[label="Bemax\nhave\nthey\nbribed\nVlada?\nPrihod 83M" image="Bemax.png"]
+  Kosovo[shape=box]
+  Radgost[shape=box]
+  Serbia[shape=box fontcolor=salmon]
+  Serbia -> Kosovo[label="Montenegro\nacknowledged\nindependance"]
+  Serbia -> SPC[color=salmon]
+  Serbia -> "Александар\nВучић"
+  
+  #{rank=same
+  #  ДемократскаЦрнаГора
+  #  DPS[label="Demokratska\npartija\nsocijalista" image="DPS.png"]
+  #  ZBNK[label="ZBNK\npro serbian"]
+  #  "Srpske\nnarodne\nstranke"
+  #}
+  
+  СНП -> ДНП
+  СНП -> ДушкоЈовановић
+  ДНП -> MilanKnežević
+  ДемократскаЦрнаГора[label="Демократска\nЦрна\nГора" image="ДемократскаЦрнаГора.png"]
+  "Srpske\nnarodne\nstranke" -> АндријаМандић
+  
+  OppositionMedia -> ETV
+  OppositionMedia -> N1
+  OppositionMedia -> Analytica
+  
+  ASK[label="Agencija\nza sprječavanje\nkorupcije"]
+  ComissionDeVenise
+  
+  DržavnoTužilaštvo[label="Državno\nTužilaštvo"]
+  Police
+  
+  "4 aircrafts\nwere not\nworking\nduring firefight"[shape=oval]
+  "161 УЦСПН"[fontcolor=red]
+  AmfilohijeRadović -> JakovMilatović[label="orden\nspomenik\nu Kolasin\nhelped\npower change\n2010\n(secularnost\ncrna gore)" color=salmon fontcolor=salmon dir=back]
+  AmfilohijeRadović -> BojanJovanović[label="prikrivanje\npedofilije" dir=back style=dashed]
+  #AmfilohijeRadović -> Kolasin[label="spomenik" color=salmon fontcolor=salmon]
+  belvederskihDešavanja[label="belvederskih\ndešavanja\n2021-09-05" shape=oval]
+  "Cetinje\nmass\nshooting\n2025-01-01"[shape=oval]
+  AronŠaviv[label="Aron\nŠaviv"]
+  АлексаБечић[label="Алекса\nБечић\nDeputy\nPrime Minister\nof Montenegro\ninformation support\nfor security\nservice clearance" image="АлексаБечић.png" fontcolor=orange]
+  AleksandrMijajlović[label="Aleksandr\nMijajlović\n" fontcolor=grey]
+  AntiImmigrantRhetoric[label="Anti-immigrant\nrhetoric\n2025-09" shape=oval]
+  AndrejKaluđerović[label="Andrej\nKaluđerović\npredstavnik\nželjezničkog\nsaobraćaja"]
+  AnđelaVojinović
+  АндријаМандић[label="Андрија\nМандић\nпредсједник\nСкупштине" image="АндријаМандић.png" fontcolor=salmon]
+  VladimirNovović[label="Vladimir\nNovović\nglavni\nspecijalni\ndržavni\ntužilac" image="VladimirNovović.png" fontcolor=orange]
+  BorisBogdanović[label="Boris\nBogdanović\nčlan\nOdbora\nza\nbezbjednost\ni\nodbranu" image="BorisBogdanović.png" fontcolor=orange]
+  blokadeželjezničkogsaobraćaja[label="blokade\nželjezničkog\nsaobraćaja\n2025-08" shape=oval]
+  BećirVuković[label="Bećir\nVuković\nTrinaestojulskoj\nnagradi"]
+  #"državni udar iz 2016"[shape=oval]
+  DPS[label="Demokratska\npartija\nsocijalista" image="DPS.png" titleloc=b]
+  DržavniUdarIz2016[label="državni udar iz 2016" shape=oval color=blue fontcolor=blue]
+  ДанилоМандич[label="Данило\nМандич\nстрелял\nиз парламентского\nRange Rover"]
+  ДНП[image="ДНП.png"]
+  ETV[fontcolor=grey]
+  ZBCG[image="ZBCG.png" fontcolor=salmon]
+  CigarettesSmugling[label="Cigarettes\nSmugling"]
+  DaniloŠaranović[label="Danilo\nŠaranović\nMinistar\nunutrašnjih\nposlova" image="DaniloŠaranović.png" fontcolor=orange]
+  DanijeleMujović[label="Danijele\nMujović\nDior na nogama\nminimalac za radnike"]
+  DarkoVujović[label="Darko\nVujović\nsef\nunutrasnje\nkontrole\nrada\npolicije"]
+  DejanDrobnjak[label="Dejan\nDrobnjak\nsamostalni policijski inspektor\nza suzbijanje opšteg kriminaliteta\nu Stanici krminalističke policije CB Pljevlja"]
+  DejanĐukić[label="Dejan\nĐukić\npredsjednik\nsindikata\nsudstva"]
+  DemokratskgFront[label="Demokratskg\nFront\ncoalition"]
+  DraganDudić[label="Dragan\nDudić\ncaptain\ndrug traffic\nkilled" fontcolor=grey]
+  DraganKrapović[label="Dragan\nKrapović\nministar\nodbrane" image="DraganKrapović.png"]
+  DritanAbazović[label="Dritan\nAbazović" image="DritanAbazović.png"]
+  ДушкоЈовановић[label="Душко\nЈовановић\nновинар" fontcolor=red image="ДушкоЈовановић.png"]
+  ДушкоМарковић[label="Душко\nМарковић\nПредсједник\nВладе" fontcolor=grey image="Duško_Marković.png"]
+  DžozefAsad[label="Džozef\nAsad\noperativac\nCIA"]
+  EvropaSad[label="Европа сад\nпопулизам\nлиберализам\nантикорупција\nпроевропеизам" labelloc=b imagepos=t image="EvropaSad.png"]
+  EuropeanUnionAccession[label="European Union Accession\n79% votes\n7 closed chapters out of 33" shape=oval style=dashed fontcolor=blue]
+  EduardŠišmakov[label="Eduard\nŠišmakov" fontcolor=red]
+  GoranŽugić[label="Goran\nŽugić\nsavjetnik\nza bezbjednost\npredsjednika" image="GoranŽugić.png" fontcolor=red]
+  GoranJokić[label="Goran\nJokić\nnačelnik\nRegionalnog\ncentra\nbezbjednosti\n'Centar'" image="GoranJokić.png"]
+  Jadran[label="Školski\nbrod" image="Jadran.png"]
+  JakovMilatović[label="Jakov\nMilatović\nPredsjednik" labelloc=b image="JakovMilatović.png"]
+  JelenaPerović[label="Jelena\nPerović\ndirektorica\nASK"]
+  ЈованМићовић[label="Јован\nМићовић\nЈоаникије II\nје архиепископ\nцетињски и митрополит\nцрногорско-приморски" image="ЈованМићовић.png"]
+  "Филологический факультет"
+  HarisĐurđević[label="Haris\nĐurđević\načelnik\nCentra\nbezbjednosti\nPljevlja"]
+  IgorRmandić[label="Igor\nRmandić\npredsjednik\nsindikata\npolicije"]
+  Iljabogdanovic[label="Ilja\nBogdanovic\nlikvidiran\n2025-04-24\npeto ubistvo\nza godinu" fontcolor=grey]
+  IndependenceReferendum2006[label="Independence referendum 2006" shape=oval fontcolor=deepskyblue color=deepskyblue]
+  JohannSattler[label="Johann\nSattler\nEU Ambassador" fontcolor=blue]
+  KavačClan[label="Kavač\nclan" fontcolor=olive]
+  Kolasin[shape=box]
+  KolektorUBotunu[label="kolektor\nu Botunu\n33M EUR" shape=box style=dashed]
+  LazarŠćepanović[label="Lazar\nŠćepanović\nV. d.\ndirektora\nUprave\npolicije" image="LazarŠćepanović.png" fontcolor=orange]
+  LukaBojović[label="Luka\nBojović" fontcolor=blue]
+  Mafia[fontcolor=olive]
+  MajaVukićević[label="MajaVukićević\nministarka\nsaobraćaja" labelloc=b imagepos=t  imagescale=false image="MajaVukićević.png"]
+  MarkoŠarović[label="Marko\nŠarović"]
+  MasterInženjering[label="Master\nInženjering\nprihodi 49M-6M" fontcolor=green]
+  MilanKnežević[label="Milan\nKnežević" image="MilanKnežević.png"]
+  MilošRakonjac[label="Miloš\nRakonjac\npomoćnika\ndirektoranza Sektor\npolicije\nposebne\nnamjene"]
+  MilivojeKatnić[label="Milivoje\nKatnić\nglavni\nspecijalni\ntužilac\n2015-2020" labelloc=b fontcolor=brown image="MilivojeKatnić.png"]
+  MiloradMarković[label="Milorad\nMarković\nvrhovnog\ndržavnog\ntužioc\n2024-"]
+  MilošŠoškić[label="Miloš\nŠoškić\nSpecijalni\ntužilac"]
+  MilojkoSpajić[label = "Milojko\nSpajić\nпредсједник\nВладе" image="MilojkoSpajić.png"]
+  MinistarstvoSaobraćaja[label="Ministarstvo\nSaobraćaja"]
+  MiodragKnežević[label = "Miodrag\nKnežević\nnačelnika\nOB\nTivat"]
+  MohamedAliAlabbar[label="Mohamed\nAli\nAlabbar\nEmirati\nbusinessman\nBurj Khalifa\nDubai Mall" image="MohamedAliAlabbar.png"]
+  МилоЂукановић[label="Мило\nЂукановић\nPredsjednik" fontcolor=grey image="МилоЂукановић.png"]
+  NATOAccession2017[label="NATO Accession 2017" style=dashed fontcolor=blue shape=oval]
+  NATO[fontcolor=blue]
+  NikolaJovanović[label="Nikola\nJovanović\nPredsjednik\nOpštine\nBudva"]
+  nožemRanjenPodgoričanin[label="nožem\nRanjen\nPodgoričanin\nu Zabjelo\n2025-10-26\ndestroyed\nTurk\nrestaurant\nand auto" shape=oval color=khaki fontcolor=khaki]
+  October5Revolution2000[label="October 5 Revolution 2000" shape=oval fontcolor=deepskyblue color=deepskyblue]
+  OppositionMedia[label="opposition\nmedia"]
+  PatriotDefenseGroup[label="Patriot\nDefense\nGroup" fontcolor=blue]
+  PetarLazović[label="Petar\nLazović"]
+  Plantaže[label="Plantaže\nPrihod 35M" fontcoloe=green]
+  
+  NSD[label="Нова\nСрпска\nДемократија" image="NSD.png" fontcolor=salmon]
+  ПавлеЂуришић[label="Павле\nЂуришић\nChetnik\nMontenegrin Serb\nofficer of\nthe Royal\nYugoslav Army\nSpomenik\nčetničkom\nzločincu\nu crkvi\nu Beranama" image="ПавлеЂуришић.png"]
+  RentPricesRise[label="rent\nprices\nrise" shape=oval style=dashed]
+  peticijapoboljšanjepolicijskihslužbenika[label="peticija\npoboljšanje\npolicijskih\nslužbenika\n2025-08" shape=oval]
+  RadojeZvicer[label="Radoje\nZvicer" fontcolor=olive]
+  RTCG
+  Russia[fontcolor=red]
+  SerbianAnnexationOfMontenegro1918[label="Serbian\nAnnexation\nof Montenegro 1918" fontcolor=salmon color=salmon]
+  SašaMujović[label="Saša\nMujović\nMinistar\nenergetike\nGradonačelnik\nPodgorice" image="SašaMujović.png"]
+  SDT[label="Specijalnog\ndržavnog\ntužilaštva"]
+  SPO[label="Specijalnog\npolicijskog\nodjeljenja"]
+  SPC[label="Srpska\npravoslavna\ncrkva" fontcolor=salmon]
+  Skaljari[fontcolor=olive]
+  "Skupljali eure za Demokrate"[shape=oval]
+  SkyECC[label="Sky ECC" shape=oval]
+  Srbija[fontcolor=salmon]
+  StefanBelada[label="Stefan\nBelada\nčlanovi\nkavačkog\nklana\nubien 2025-09-24" fontcolor=red]
+  TuneluDoVišegSuda2023[label="Tunelu\nDo\nVišeg\nSuda\n2023" shape=oval fontcolor=olive color=olive]
+  TurskiRadnici[label="Turski\nradnici"]
+  TamaraVujović[label="Tamara\nVujović\nministarka\nkulture\ni medija" image="TamaraVujović.png"]
+  "ubistvo\nIvan\nMilacic\n2025-07-16"[shape=oval fontcolor=olive color=olive]
+  "ubistvo\nIgor\nNedović\n2025-07-19"[shape=oval fontcolor=olive color=olive]
+  "ubistvo\Stefan\nBelada 2025-09-24"[shape=oval fontcolor=olive color=olive]
+  "ubistvo\nu Kotoru 2025-10-07"[shape=oval fontcolor=olive color=olive]
+  УједињенаРеформскаAкција[label="Уједињена\nРеформска\nAкција" image="УједињенаРеформскаAкција.png"]
+  UstavnogSud[label="Ustavnog\nsud"]
+  Ultra
+  VladanIvanović[label="Vladan\nIvanović" fontcolor=green]
+  #VladanIvanović -> MasterInženjering[fontcolor=green]
+  NenadKnežević[label="Nenad\nKnežević\nKnez\npop pevač"]
+  "перекрытие\nдороги\nПодгорица-\nЦетинье"[shape=oval]
+  VelimirFurtula[label="Velimir\nFurtula\npomoćnik\ndirektora\nza Sektor\nza borbu\nprotiv\nkriminala"]
+  VladimirMoisejev[label="Vladimir\nMoisejev\n(Popov)"]
+  "Vijeće\nza nacionalnu\nbezbjednost\nVeting\nčistka\ncrnogorskih\nsudija\n2025-07-27"[shape=oval]
+  SnežanaVujović[label="Snežana\nVujović\nŠefica\nkabineta" fontcolor=grey]
+  SeverinaVučković[label="Severina\nVučković\nCroatian\nsinger"]
+  ZakonOPorezuNaNepokretnosti[label="Zakon\n o porezu\nna nepokretnosti" shape=oval style=dashed]
+  zakonOStrancima[label="zakon\no\nStrancima\n2025-10-30" style=dashed]
+  Zeta[label="Narko klan" fontcolor=olive]
+  ZlatkoAjković[label="Zlatko\nAjković"]
+  Zetagradnja[label="Zetagradnja" image="Zetagradnja.png"]
+  ZoranLazović[label="Zoran\nLazović\nšef\nSektora MUP\nza borbu\nprotiv\norganizovanog\nkriminala"]
+  "1.150.659\neura\nsatovi"[shape=octagon]
+  "215k\neura\ndonate\nvatrogasci"[shape=oval]
+  RadovanKrivokapić[label="Radovan\nKrivokapić\nubijen\n2025-08-30" fontcolor=red]
+  
+  WorldCheck[label="World\nCheck\nRisk\nIntelligence\ndatabase"]
+  
+  # events
+  "закон\nо\nзапрете\nблокировки\nулиц"[shape=oval]
+  "rezolucije\no genocidu\nu Jasenovcu?\n2024-06-28"[shape=oval]
+  "demonstration\nVilla\nGorica"[shape=oval]
+  
+  "161 УЦСПН" -> EduardŠišmakov [color=red]
+  "161 УЦСПН" -> VladimirMoisejev [color=red]
+  
+  AleksandrMijajlović -> ETV[label="urednik" color=grey]
+  
+  ANB -> PetarLazović[label="službenik"]
+  
+  AndrejKaluđerović -> blokadeželjezničkogsaobraćaja
+  
+  АндријаМандић -> "закон\nо\nзапрете\nблокировки\nулиц"
+  АндријаМандић -> "rezolucije\no genocidu\nu Jasenovcu?\n2024-06-28"
+  АндријаМандић -> BećirVuković[dir=back]
+  АндријаМандић -> ДанилоМандич[label="племянник\nтелохранитель"]
+  АндријаМандић -> NikolaJovanović[label="обвинение\nв\nпокулении" dir=back style=dashed]
+  АндријаМандић -> AndrijaNikolić[label="predsjednik\nAnketnog\nodbora" lhead=cluster_poslanik]
+  
+  AnđelaVojinovic -> PAVLEVOJINOVIĆ -> GoldSecurity -> "Tender MUP-a od 120.000 eura"
+  
+  AmfilohijeRadović -> TamaraVujović[label="agreed\nspomenik\nu Kolasin" dir=back color=salmon fontcolor=salmon]
+  
+  AronŠaviv -> DžozefAsad[label="stupio\nu kontakt\navguste"]
+  
+  Bemax     -> TurskiRadnici
+  Bemax     -> BorisBogdanović[label="tuzba" style="dashed" color=green]
+  
+  DaniloŠaranović -> "4 aircrafts\nwere not\nworking\nduring firefight"[style=dotted dir=back]
+  DaniloŠaranović -> SnežanaVujović
+  DaniloŠaranović -> VelimirFurtula
+  DaniloŠaranović -> DarkoVujović
+  DaniloŠaranović -> IgorRmandić
+  DaniloŠaranović -> MilošRakonjac
+  DaniloŠaranović -> HarisĐurđević -> DejanDrobnjak
+  DaniloŠaranović -> GoranJokić -> Radgost
+  DaniloŠaranović -> MiodragKnežević
+  DaniloŠaranović -> LazarŠćepanović[color=orange]
+  DaniloŠaranović -> ПавлеЂуришић[label="police\ndid\nnot\ninterfere" style=dashed dir=back color=salmon]
+  DaniloŠaranović -> "перекрытие\nдороги\nПодгорица-\nЦетинье"[label="demonstration\ndemanding\nresignations " style=dotted dir=back]
+  DaniloŠaranović -> "ubistvo\nu Kotoru 2025-10-07"[style=dashed dir=back color=olive]
+  DaniloŠaranović -> TuneluDoVišegSuda2023[style=dashed dir=back color=olive]
+  DaniloŠaranović -> nožemRanjenPodgoričanin[label="Turkey:\nno response\nextradiction\nrequests" dir=back style=dashed color=khaki fontcolor=khaki]
+  
+  zakonOStrancima nožemRanjenPodgoričanin
+  
+  DraganKrapović -> Jadran[label="sključivo\ncrnogorske\nistorijske\nbaštine"]
+  
+  DPS -> Nikšić[label="35.5%"]
+  DPS -> АндријаМандић[label="17 / 81\nпосланика"]
+  DPS -> AndrijaNikolić[label="poslanik je\nu Skupštini\nCrne Gore"]
+  ZBNK -> Nikšić[label="34.9%"]
+  
+  ZBCG -> ДНП[color=salmon]
+  ZBCG -> NSD[color=salmon]
+  
+  ДемократскаЦрнаГора -> АлексаБечић[label="osnivač\ni\ntrenutni\nlider\nstranke" dir=back color=orange]
+  ДемократскаЦрнаГора -> AnđelaVojinovic[color=orange]
+  ДемократскаЦрнаГора -> DaniloŠaranović[label="Osnivač" color=orange]
+  ДемократскаЦрнаГора -> АндријаМандић[label="7 / 81 poslanika" fontcolor=orange color=orange]
+  ДемократскаЦрнаГора -> BorisBogdanović[label="Generalni\nje\nsekretar" color=orange]
+  ДемократскаЦрнаГора -> "Skupljali eure za Demokrate"[color=orange dir=back style=dashed]
+  
+  DemokratskgFront -> NSD[label="политичка\nкоалиција"]
+  DemokratskgFront -> AronŠaviv[label="šef\nkampanje\nza izbore\n2016"]
+  
+  DržavniUdarIz2016 -> NATOAccession2017
+  DržavniUdarIz2016 -> АндријаМандић[label="went to\nMoscow\n5 godine\nzatvoru" style=dashed color=deepskyblue fontcolor=deepskyblue]
+  DržavniUdarIz2016 -> MilanKnežević[label="went to\nMoscow"]
+  DržavniUdarIz2016 -> MilivojeKatnić[label="specijalni\ndržavni\ntužilac\nu sudskom\npostupku" dir=back style=dashed]
+  
+  DžozefAsad -> DržavniUdarIz2016[label="uhapšen\n u Abu Dhabiju\nSAD zatražile\npusti\niz pritvora"]
+  DžozefAsad -> MilošŠoškić[label="manipulačia\ndokazivnim\nmaterialam\n2025-10-07" style=dashed]
+
+  EvropaSad -> АндријаМандић[label="20 / 81\nпосланика" color=blue, fontcolor=blue]
+  EvropaSad -> JakovMilatović[color=blue, fontcolor=blue]
+  EvropaSad -> MilojkoSpajić[color=blue, fontcolor=blue]
+  #EvropaSad -> ПавлеЂуришић[dir=back style=dashed]
+  EvropaSad -> SašaMujović[color=blue, fontcolor=blue]
+  
+  Jadran -> Croatia -> "3\nevents"
+   
+  JakovMilatović -> AntiImmigrantRhetoric
+  JakovMilatović -> VelikaPlaža[label="investment\nproject"]
+  JakovMilatović -> "demonstration\nVilla\nGorica"[label="награда\nиспользована\nв политических\nцелях"]
+  JakovMilatović -> MilojkoSpajić
+  JakovMilatović -> AndrijaNikolić[label="orden\nAmfilohiju\nistorijskog\nrevizionizma\nnormalizuju\nekstremni\nnacionalizam" dir=back style=dashed]
+  
+  ЈованМићовић -> ПавлеЂуришић[label="history\nrevision" color=salmon]
+  JohannSattler -> ETV[label="odgovor" fontcolor=blue color=blue]
+  
+  IndependenceReferendum2006 -> DržavniUdarIz2016
+  
+  MiloradMarković -> MilanKnežević[label="назначением\nобязяны\nМандичу" style=dashed dir=back color=salmon fontcolor=salmon]
+  MiloradMarković -> JelenaPerović[label="uhapšena\nzloupotreba\nslužbenog\npoložaja"]
+  MiloradMarković -> АндријаМандић[label="не\nрасследован\nникто\nиз\nкоманды\nМило\nЂукановић" dir=back style=dashed color=salmon fontcolor=salmon]
+  
+  MilojkoSpajić -> nožemRanjenPodgoričanin[label="odluka\no privremenom\nukidanju\nbezviznog\nrežima\nza državljane\nTurske" style=dashed]
+  
+  NATOAccession2017 -> EuropeanUnionAccession
+  
+  October5Revolution2000 -> IndependenceReferendum2006
+
+  
+  ETV -> "Sonja Drobac"
+  EduardŠišmakov -> DržavniUdarIz2016[color=red]
+  EuropeanUnionAccession -> EvropaSad[color=blue]
+  EuropeanUnionAccession -> KolektorUBotunu[label="Chapter 27\nEnvironment" color=blue]
+  EuropeanUnionAccession -> RentPricesRise[label="rised\nChroatia"]
+  
+  DržavnoTužilaštvo -> "demonstration\nVilla\nGorica"[label="расследование\nприменение\nсилы"]
+   
+  
+  VladimirNovović -> "ETV"[label="nije\ndo sada\nni formirao\npredmet\nza Skaj\nkomunikaciji" dir=back style=dashed color=grey]
+  VladimirNovović -> SDT[color=orange]
+  "Vijeće\nza nacionalnu\nbezbjednost\nVeting\nčistka\ncrnogorskih\nsudija\n2025-07-27" -> "ubistvo\nIgor\nNedović\n2025-07-19"[dir=back]
+  "ubistvo\Stefan\nBelada 2025-09-24" -> "ubistvo\nIgor\nNedović\n2025-07-19"[dir=back color=olive]
+  "ubistvo\nu Kotoru 2025-10-07" -> "ubistvo\Stefan\nBelada 2025-09-24"[style=dashed dir=back color=olive]
+  
+  BećirVuković -> "demonstration\nVilla\nGorica"
+  
+  BorisBogdanović -> "Opposition\nMedia"[label="target" style=dashed]
+  
+  IgorRmandić -> peticijapoboljšanjepolicijskihslužbenika
+  
+  MilojkoSpajić -> АлексаБечић[lhead=cluster_min]
+  MilojkoSpajić -> SašaMujović
+  
+  PatriotDefenseGroup -> DžozefAsad[label="u kontakt"]
+  
+  RadojeZvicer -> KavačClan[color=olive]
+  RadojeZvicer -> VladanIvanović[label="5 stan\nu Master\nkvart" color=olive fontcolor=olive]
+  
+  RentPricesRise -> MilojkoSpajić[label="blames\nimmigrants" dir=back]
+  
+  SDT -> AleksandrMijajlović[label="organizovanoj\nkriminalnoj\ngrupi" style=dashed color=orange]
+  SPO -> AleksandrMijajlović[label="organizovanoj\nkriminalnoj\ngrupi" style=dashed color=orange]
+  
+  SerbianAnnexationOfMontenegro1918 -> October5Revolution2000
+  Skaljari -> RadovanKrivokapić[label="član\nklana" fontcolor=olive color=olive]
+  Skaljari -> SkyECC -> "Skupljali eure za Demokrate"[label="član\nklana" fontcolor=olive color=olive]
+  SkyECC   -> DritanAbazović[label="tužuilački\nukloniti\nsa pozicija\nbrat Abaz"]
+  SašaMujović -> DanijeleMujović[label="supruga"]
+  
+  TurskiRadnici -> AntiImmigrantRhetoric[dir=back style=dashed]
+  
+  "Александар\nВучић" -> АндријаМандић[label="odlikovao"]
+  
+  KavačClan -> StefanBelada[label="Djevojka\nranjena\nna motoru\n2025-09-07" color=olive fontcolor=olive]
+  KavačClan -> PetarLazović[label="Europol:\nčlan\nkavačkog\nklana\nšverc\nkokaina" color=olive fontcolor="olive"]
+  
+  Mafia -> RadojeZvicer[color=olive]
+  Mafia -> Skaljari[color=olive]
+  Mafia -> Zeta[color=olive]
+  Mafia -> LukaBojović[color=olive]
+  
+  MajaVukićević -> "перекрытие\nдороги\nПодгорица-\nЦетинье"[label="демонстранты\nответственны\nза нарушения\nв работе"]
+  МилоЂукановић -> GoranŽugić
+  МилоЂукановић -> "1.150.659\neura\nsatovi"
+  
+  MilošŠoškić -> "Zoran\nLazović"[label="podigao"]
+  MilošŠoškić -> MilivojeKatnić[label="zloupotrebe\npoložaja" style=dashed]
+  MilivojeKatnić -> MilošŠoškić[label="manipulačia\ndokazivnim\nmaterialam\n2025-10-07" style=dashed]
+  
+  "перекрытие\nдороги\nПодгорица-\nЦетинье" -> "Cetinje\nmass\nshooting\n2025-01-01"[dir=back]
+  "ubistvo\nIvan\nMilacic\n2025-07-16" -> "Cetinje\nmass\nshooting\n2025-01-01"[dir=back]
+  "ubistvo\nIgor\nNedović\n2025-07-19" -> "ubistvo\nIvan\nMilacic\n2025-07-16"[dir=back]
+  
+  УједињенаРеформскаAкција -> DritanAbazović
+  
+  VladimirMoisejev -> DržavniUdarIz2016
+  VladanIvanović -> MasterInženjering[label="ovner" fontcolor=green color=green]
+  
+  VelikaPlaža[label="Velika\nPlaža" shape=box]
+  Nikšić[label="Velika\nPlaža" shape=box]
+  
+  NSD -> АндријаМандић[label="9 / 81 poslanika" fontcolor=salmon color=salmon]
+  NSD -> "Marko\nKovačević\npredsjednik\nOpštine\nNikšić\ncorruption"[label="портпарол"]
+  
+  ComissionDeVenise -> "Уставни\nсуд"
+  DejanDrobnjak -> ASK[label="ne\nprijavljuje\nvikendicu"]
+  HarisĐurđević -> ASK[label="ne\nprijavljuje\nvikendicu"]
+  
+  ZoranLazović -> PetarLazović[label="sin"]
+   
+   
+  CyrilAndMethodiusDay[label="Cyril\nAnd\nMethodius\nDay" shape=ellipse]
+  LavirintDevedesetih[label="Lavirint\ndevedesetih"     shape=ellipse]
+  Nov24Shoot[shape=ellipse]
+  SrećanDanNezavisnosti[label="srećan dan nezavisnosti"]
+  
+  ThreeFingerSalute[label="Three\nFinger\nSalute\nSerbian\nnationalists"]
+  VSign[label="V-sign\nCroats"]
+  OKGesture[label="OK gesture\nMacedonia"]
+  RaisedFist[label="raised\nfist\ncommunist\npartisan"]
+  openHand
+  
+  subgraph cluster_1 {
+    style = dashed
+    label="Predsjednik"
+    МилоЂукановић 
+    JakovMilatović
+  }
+  
+  subgraph cluster_2 {
+  style = dashed
+  label="предсједник\nВладе"
+  ДушкоМарковић
+  MilojkoSpajić
+  }
+  
+  subgraph cluster_3 {
+  style = dashed
+  label="новинар"
+  ДушкоЈовановић
+  }
+  
+  ДушкоМарковић -> ДушкоЈовановић[label="Omerta\nMilanKnežević" style=dashed]
+  
+  DarkoVujović -> SnežanaVujović[dir=none label="bračan par"]
+  {rank=same DarkoVujović -> ZlatkoAjković[dir=none label="fotografija"]}
+  
+  Nov24Shoot -> stolenCitroyen -> zapalenon
+  Nov24Shoot -> "1monthOfPreparation"
+  Nov24Shoot -> "8members"
+  Nov24Shoot -> "2vatra"
+  
+  
+  SPC -> ЈованМићовић[lhead=cluster_arhiepiskop color=salmon]
+  #LavirintDevedesetih -> ПавлеЂуришић[label="history\nrevision"]
+  LavirintDevedesetih -> handSymbols -> ThreeFingerSalute
+               handSymbols -> VSign
+               handSymbols -> OKGesture
+               handSymbols -> RaisedFist
+               handSymbols -> openHand
+  LavirintDevedesetih -> MainCharacters
+            -> Miloshevich
+  LavirintDevedesetih -> events
+               events -> "collapse\nof\nthe\ncommunist\nparty"
+               events -> "burned\nflag"
+               events -> "football\nfans\nfight"
+  LavirintDevedesetih -> luxary
+               luxary -> beretta
+               luxary -> "silicon\nbreasts"
+  LavirintDevedesetih -> flags
+  LavirintDevedesetih -> war
+               war -> genocide
+               war -> rape
+               war -> steal
+  LavirintDevedesetih -> propaganda  
+               propaganda -> maps
+  LavirintDevedesetih -> warOpposition
+               warOpposition -> journalists
+               warOpposition -> radioBroadcasters
+  LavirintDevedesetih -> finance
+               finance -> inflation
+               finance -> piramids
+  LavirintDevedesetih -> gangs
+  LavirintDevedesetih -> drugs
+  LavirintDevedesetih -> humor
+  LavirintDevedesetih -> gazlighting
+               gazlighting -> ustasha
+  
+  SrećanDanNezavisnosti -> Bar
+  Bar -> NenadKnežević[label="performed"]
+  Bar -> SeverinaVučković[label="performed"]
+  
+  Zeta -> ZlatkoAjković
+  
+  Budva -> "Petar\nOdžić\npredsjednik\nSkupštine"
+  "Zoran\nĐinđić\nпредседник\nВладе\nСрбије"[fontcolor=grey]
+  "Иван\nСтамболић\nпредседник\nпредседништва\nСрбије"[fontcolor=grey]
+  "Zoran\nLazović"[label="Zoran\nLazović\nkomandant\ndiverzantske\njedinice\nvojske\n1991"]
+  
+  "Duško\nKnežević" -> "Atlas Group" -> "Adria TV"
+  
+  SPC -> "Groblja"[style=dotted label="wants\nownership\nsome\nillegal"]
+  "Montenegrin\nOrthodox\nChurch"
+  
+  DPS -> МилоЂукановић
+  DPS -> "Dragane\nĐuranović" [style=dotted label="protivzakonitom" dir=back]
+  DPS -> "Danijel Živković"[label="Predsjednik"]
+  "Danijel Živković" -> LukaBojović[style=dotted label="učestvovao\nu formiranju\nvlasti\nu Podgorici"]
+  LukaBojović -> "Zemun\nclan"[label="šef"]
+  "Zemun\nclan" -> "Crnogorske\ndržavne\nbezbednosti"[label="dužio oružje"]
+  
+  "Crnogorske\ndržavne\nbezbednosti" -> "Zoran\nLazović"
+  "Crnogorske\ndržavne\nbezbednosti" -> "Duška\nGolubović\nprvog\ndirektora"
+  
+  ЈованМићовић -> CyrilAndMethodiusDay[label = "not mentioned\nMontenegrins\nas Slavs"]
+  ЈованМићовић -> belvederskihDešavanja[dir=back style=dotted]
+
+  WorldCheck -> AronŠaviv[label="ruined\nreputation\nafter\nred\nnotice\nand\nturned\nclients\naway"]
+  
+  "Uprave\npolicije" -> "Veselin Veljović" -> "Zoran\nLazović"
+  "Zoran\nLazović" -> "svadbi\nSafeta\nKalića\nu Rožajama"[style=dotted]
+  "Zoran\nLazović" -> "Naser\nKeljmnedijem"
+  
+  "Zemun\nclan" -> "Milorad\nUlemek\nLegija"
+  
+  KolektorUBotunu -> MilanKnežević[label="opposes\nconstruction" dir=back style=dashed]
+  
+  "Milorad\nUlemek\nLegija" -> "Zoran\nĐinđić\nпредседник\nВладе\nСрбије"[style=dashed label="атентата"]
+  "Milorad\nUlemek\nLegija" -> "Иван\nСтамболић\nпредседник\nпредседништва\nСрбије"[style=dashed label="Убиство"]
+  
+  "Strategija\nza evropsku\ni građansku\nCrnu Goru\nSTEGA" -> "Groblja"[style=dotted label="only\nstate\owned"]
+  "Strategija\nza evropsku\ni građansku\nCrnu Goru\nSTEGA" -> MilojkoSpajić[style=dotted label="vlasništva\nnad grobljima\nalong\nbudžeta"]
+  
+  MohamedAliAlabbar -> VelikaPlaža
+  MohamedAliAlabbar -> АлексаБечић[label="Montenegro\nis a secure\nplace for investment"]
+  
+  "215k\neura\ndonate\nvatrogasci" -> MohamedAliAlabbar
+  
+  MinistarstvoSaobraćaja -> AndrejKaluđerović
+  
+  MiodragKnežević -> MarkoŠarović[label="избиение\nподбросили\nкокаин\nза расследование\nкриминальной\nдеятельности"]
+  
+  TamaraVujović -> OppositionMedia[label="raspiruju\nvjersku\nmržnju" style=dashed]
+  TamaraVujović -> OppositionMedia[label="zahtjev\nSpajiću\nza razrješenje\nministarke\nVujović" style=dashed dir=back]
+  
+  Ultra -> nožemRanjenPodgoričanin[label="Turci napolje\ndemonstrations" style=dashed]
+   
+  АлексаБечић   -> "перекрытие\nдороги\nПодгорица-\nЦетинье"[label="demonstration\ndemanding\nresignations " style=dotted dir=back]
+  
+  #"Андрија\nМандић\nПредседник\nСкупштине" -> budžeta
+  #DPS -> budžeta[style=dashed label="blokirala\n2025-01-20"]
+  
+  MilojkoSpajić -> "Dragane\nĐuranović"[style=dashed label="remove"]
+  
+  "Уставни\nсуд" -> "Dragane\nĐuranović"
+  
+  DPS -> "Marko\nKovačević\npredsjednik\nOpštine\nNikšić\ncorruption"[style=dotted label="nezakonitom\npostupanju"]
+  "Marko\nKovačević\npredsjednik\nOpštine\nNikšić\ncorruption" -> ASK[style=dotted label="nezakonitom\npostupanju"]
+  
+  SPC -> Budva
+  "Kamo\nŚutra" -> "Cetinje\nmass\nshooting\n2025-01-01"[label="demonstration\ndemanding\nresignations" style=dotted dir=back]
+  
+  
+  "закон\nо\nзапрете\nблокировки\nулиц" -> "перекрытие\nдороги\nПодгорица-\nЦетинье"
+  
+  "demonstration\nVilla\nGorica" -> police[label="biber\nsprej" dir=back]
+  
+  ZakonOPorezuNaNepokretnosti -> JakovMilatović[label="vratio\nparlamentu\nna ponovno\nodlučivanje" dir=back]
+  ZakonOPorezuNaNepokretnosti -> Plantaže[style=dashed]
+  Zetagradnja -> TurskiRadnici
+  
+  subgraph cluster_arhiepiskop {
+    label="архиепископ"
+    {
+      rank=same
+      AmfilohijeRadović -> ЈованМићовић[label="new"]
+    }
+  }
+  
+  subgraph cluster_min {
+    label="ministar"
+    style = dashed
+      АлексаБечић
+      DaniloŠaranović
+      DraganKrapović
+      MajaVukićević
+      MinistarstvoSaobraćaja
+      TamaraVujović
+  }
+  
+  subgraph cluster_poslanik {
+    label="poslanik"
+    style = dashed
+    AndrijaNikolić
+    BorisBogdanović
+  }
+  
+  subgraph cluster_tužilac {
+    label="tužilac"
+    style = dashed
+    MiloradMarković
+    MilivojeKatnić
+    MilošŠoškić
+    VladimirNovović
+  }
+  
+  "2025-10-20" -> "2025-10-27"[dir=none]
+  {
+    rank=same
+    "2025-10-20"
+    "Amfilohij\norden"[fontcolor=salmon]
+    "EU-RU\nSancions #19"[fontcolor=blue]
+    Pedofilija[fontcolor=blue]
+    "smena\nministarke\nkulture"[fontcolor=deepskyblue]
+    Pedofilija -> "Amfilohij\norden"[fontcolor=blue color=blue]
+    "Андрија\nМандић"[fontcolor=salmon]
+    "Андрија\nМандић" -> "Milorad\nMarković"[color=salmon]
+    "nožem\nRanjen\nPodgoričanin"[fontcolor=khaki]
+  }
+  {
+  }
+}
+
+
+# 2025-04-24 https://www.youtube.com/watch?v=PKJcWAA4OZw       peto ubistvo\nza godinu
+# 2025-04-12 https://youtu.be/kCAUNZlXJWc?si=KXPhDkJG-gWf9d97&t=350  sest policajaca suspendovani
+# 2025-04-08 https://youtu.be/Ta66o2nRPeM?feature=shared&t=1692    Skaljaraci izbori Niksic
+# 2025-04-08 https://youtu.be/Ta66o2nRPeM?feature=shared&t=272     МилоЂукановић fotomontaze satove
+# 2025-04-08 https://youtu.be/PYo7oKViUg4?feature=shared&t=736             cleaning in police related to Serbia and exPresident
+# 2025-04-04 https://youtu.be/uVifF9Anxpo?si=X2G6T0S6yH98khKf&t=1832 Milovan Pavecivic бывший помошник полиции угроза убийства
+# 2025-04-03 https://www.youtube.com/watch?v=guzIanpqC0A  Emisija: Sjenke - Ubistvo Edmonda Mustafe - 03.04.2025.
+
+
+
+# https://youtu.be/hp8FLb_LD2w?si=8Ts6zhSHD00Q7qeJ&t=148  2025-02-18 Мило Ђукановић prevara 
+# https://youtu.be/fy--S6GTtgg?si=EC2T8az-MDevNOds&t=698 -- Serbian spy, predsednik, businessman
+# https://youtu.be/ie8wQVIMxoE?si=2U0nZ8I7Gg_a4_S8&t=262  2025-02-18 Sky Shkalara ANB
+# https://youtu.be/lrFZqsWHsLI?si=qs9Mpp1mTLwILcsr&t=1587 2025-02-18 Zoran Lazarovic
+# https://youtu.be/RB5U3hIDLKg?si=fysTHgDD0TeVNZgK&t=149  2025-02-21 Zoran Lazarovic Sky
+# https://youtu.be/JrfigoptNkY?si=WThZHOBn_lDNKjaK&t=179  2025-02-24 Zoran Lazarovic
+# https://youtu.be/Enrb1Om594c?si=8MYeYmwRpFhnghyo&t=112  2025-02-25 Zoran Lazarovic
+# https://youtu.be/ir0931OThSw?si=0ohXI5Hfl5DMI9jS&t=123
+# https://youtu.be/kSwDc7nQtYA?si=ain4QBHNqCIHe-mx&t=311  MUP - Zeta klan
+# https://youtu.be/kSwDc7nQtYA?si=hvm_TSKO4oDlMseQ&t=908  Bitka za Niksic
+# https://youtu.be/4E43O37oCP4?si=2A-0D_BxMS0Uxa3R&t=263  Za nashe Kosovo i Mitohiyu. Sramota
+# https://youtu.be/JrfigoptNkY?si=54icg5I-EUIGdbHl&t=1240  Tender Plaza
+# https://www.vijesti.me/vijesti/crna-hronika/702701/biografija-operativca-zorana-lazovica
+# https://www.cdm.me/politika/zivkovic-luka-bojovic-formirao-vlast-u-podgorici/
+# https://youtu.be/yhPQELbVGMM?si=WOmMnYmacJumTLmP&t=704  BIH Shkalari
+# https://www.vijesti.me/vijesti/politika/741845/dps-niksic-kovacevic-sampion-u-krsenju-zakona-krije-se-iza-poslanickog-imuniteta
+# https://srpskainfo.com/vise-od-100-000-njih-moze-ostati-izvan-budzeta-veliki-broj-gubi-pravo-na-studentski-dom-ana-brnabic-progovorila-o-mogucim-posljedicama-za-studente/
+# https://youtu.be/Ev6k73N-9to?feature=shared&t=277  Sky Shkalari
+# https://youtu.be/lUA9dC6E2H4?si=bfgGWiK8szecn7Dc&t=2132  vanknjižna vlasnica
+# https://www.vijesti.me/vijesti/drustvo/742023/groblja-su-drzavna-svojina-ne-moze-se-dozvoliti-da-postanu-privatna-crkvena-svojina-drugih-vjerskih-zajednica
+
